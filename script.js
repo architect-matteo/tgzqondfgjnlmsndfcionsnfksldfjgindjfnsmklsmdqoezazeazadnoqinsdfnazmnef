@@ -211,7 +211,7 @@ function loadResultsList(jsonUrl, containerId) {
           return;
         }
 
-        filteredRows.forEach(function (row) {
+        filteredRows.slice().reverse().forEach(function (row) {
           var card = document.createElement('div');
           card.className = 'entry-card score-item';
 
